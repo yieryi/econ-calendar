@@ -602,7 +602,7 @@ SUMMARY:17:00 ★★★ [镍] 英国至12月3日LME镍库存变化值(吨)
 UID:data-1189274@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国至11月28日当周初请失业金人数(万人)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 19.3\n前值: 18.9 万人
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国至11月28日当周初请失业金人数(万人)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 19.5\n前值: 18.9 万人
 DTSTART:20261203T031000Z
 SUMMARY:21:30 ★★★★ [黄金] 美国至11月28日当周初请失业金人数(万人)
 UID:data-1179390@econ-calendar
@@ -656,7 +656,7 @@ SUMMARY:22:45 ★★ [金银] 美国11月标普全球综合PMI终值
 UID:data-1179396@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 23:00\n项目: 美国11月ISM非制造业PMI\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: 54.5\n前值: 54.5 --
+DESCRIPTION:【经济数据】\n真实时间: 23:00\n项目: 美国11月ISM非制造业PMI\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: 54.6\n前值: 54.5 --
 DTSTART:20261203T044000Z
 SUMMARY:23:00 ★★★ [金银] 美国11月ISM非制造业PMI
 UID:data-1179397@econ-calendar
@@ -3048,5 +3048,89 @@ DESCRIPTION:【经济数据】\n真实时间: 09:30\n项目: 中国11月规模�
 DTSTART:20261227T001000Z
 SUMMARY:09:30 ★ [大宗商品] 中国11月规模以上工业企业利润年率
 UID:data-1179830@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【财经大事】\n真实时间: 00:00\n内容: Mysteel公布澳洲、巴西铁矿石发货量\n国家: 中国\n人物: --\n重要性: 2星
+DTSTART:20261228T000000Z
+SUMMARY:00:00 [大事] ★★ 中国 Mysteel公布澳洲、巴西铁矿石发货量
+UID:event-1189453@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【财经大事】\n真实时间: 00:00\n内容: 北方港口铁矿到港量\n国家: 中国\n人物: --\n重要性: 2星
+DTSTART:20261228T001000Z
+SUMMARY:00:00 [大事] ★★ 中国 北方港口铁矿到港量
+UID:event-1189462@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 07:00\n项目: 中国至12月28日钢银电商全国城市总库存量(万吨)\n国家: 中国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: -- 万吨
+DTSTART:20261228T002000Z
+SUMMARY:07:00 ★★ [螺纹钢] 中国至12月28日钢银电商全国城市总库存量(万吨)
+UID:data-1188918@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 16:00\n项目: 中国至12月25日全国重点地区豆油商业库存(万吨)\n国家: 中国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- 万吨
+DTSTART:20261228T003000Z
+SUMMARY:16:00 ★★★ [豆油] 中国至12月25日全国重点地区豆油商业库存(万吨)
+UID:data-1188891@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 16:00\n项目: 中国至12月25日全国重点地区棕榈油商业库存(万吨)\n国家: 中国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- 万吨
+DTSTART:20261228T004000Z
+SUMMARY:16:00 ★★★ [棕榈油] 中国至12月25日全国重点地区棕榈油商业库存(万吨)
+UID:data-1188900@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 16:00\n项目: 中国至12月28日进口大豆港口库存(万吨)\n国家: 中国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- 万吨
+DTSTART:20261228T005000Z
+SUMMARY:16:00 ★★★ [大豆] 中国至12月28日进口大豆港口库存(万吨)
+UID:data-1188909@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月28日LME铅库存变化值(吨)\n国家: 英国\n重要性: 1星\n----------------\n今值: --\n预测: --\n前值: -- 吨
+DTSTART:20261228T010000Z
+SUMMARY:17:00 ★ [铅] 英国至12月28日LME铅库存变化值(吨)
+UID:data-1188927@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月28日LME铜库存变化值(吨)\n国家: 英国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- 吨
+DTSTART:20261228T011000Z
+SUMMARY:17:00 ★★★ [铜] 英国至12月28日LME铜库存变化值(吨)
+UID:data-1188936@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月28日LME铝合金库存变化值(吨)\n国家: 英国\n重要性: 1星\n----------------\n今值: --\n预测: --\n前值: -- 吨
+DTSTART:20261228T012000Z
+SUMMARY:17:00 ★ [铝合金] 英国至12月28日LME铝合金库存变化值(吨)
+UID:data-1188945@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月28日LME铝库存变化值(吨)\n国家: 英国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- 吨
+DTSTART:20261228T013000Z
+SUMMARY:17:00 ★★★ [铝] 英国至12月28日LME铝库存变化值(吨)
+UID:data-1188954@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月28日LME锌库存变化值(吨)\n国家: 英国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: -- 吨
+DTSTART:20261228T014000Z
+SUMMARY:17:00 ★★ [锌] 英国至12月28日LME锌库存变化值(吨)
+UID:data-1188963@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月28日LME锡库存变化值(吨)\n国家: 英国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: -- 吨
+DTSTART:20261228T015000Z
+SUMMARY:17:00 ★★ [锡] 英国至12月28日LME锡库存变化值(吨)
+UID:data-1188972@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月28日LME镍库存变化值(吨)\n国家: 英国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- 吨
+DTSTART:20261228T020000Z
+SUMMARY:17:00 ★★★ [镍] 英国至12月28日LME镍库存变化值(吨)
+UID:data-1188981@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国12月达拉斯联储商业活动指数\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- --
+DTSTART:20261228T021000Z
+SUMMARY:23:30 ★★★ [金银] 美国12月达拉斯联储商业活动指数
+UID:data-1179841@econ-calendar
 END:VEVENT
 END:VCALENDAR
