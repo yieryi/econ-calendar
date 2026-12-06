@@ -2,36 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n真实时间: 00:00\n内容: 沙特阿美在每月5日左右公布官方原油售价。\n国家: 沙特\n人物: --\n重要性: 3星
-DTSTART:20261205T000000Z
-SUMMARY:00:00 [大事] ★★★ 沙特 沙特阿美在每月5日左右公布官方原油售价。
-UID:event-1149505@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 02:00\n项目: 美国至12月4日当周总钻井总数(口)\n国家: 美国\n重要性: 2星\n----------------\n今值: 607\n预测: --\n前值: 607 口
-DTSTART:20261205T001000Z
-SUMMARY:02:00 ★★ [油气] 美国至12月4日当周总钻井总数(口)
-UID:data-1179434@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 02:00\n项目: 美国至12月4日当周天然气钻井总数(口)\n国家: 美国\n重要性: 1星\n----------------\n今值: 127\n预测: --\n前值: 127 口
-DTSTART:20261205T002000Z
-SUMMARY:02:00 ★ [天然气] 美国至12月4日当周天然气钻井总数(口)
-UID:data-1179435@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 02:00\n项目: 美国至12月4日当周石油钻井总数(口)\n国家: 美国\n重要性: 3星\n----------------\n今值: 470\n预测: --\n前值: 470 口
-DTSTART:20261205T003000Z
-SUMMARY:02:00 ★★★ [原油] 美国至12月4日当周石油钻井总数(口)
-UID:data-1179436@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n真实时间: 04:30\n内容: CFTC公布周度持仓报告。\n国家: 美国\n人物: --\n重要性: 2星
-DTSTART:20261205T004000Z
-SUMMARY:04:30 [大事] ★★ 美国 CFTC公布周度持仓报告。
-UID:event-1148597@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 中国11月外汇储备(亿美元)\n国家: 中国\n重要性: 3星\n----------------\n今值: --\n预测: 33900\n前值: 34051.8 亿美元
 DTSTART:20261207T000000Z
 SUMMARY:00:00 ★★★ [大宗商品] 中国11月外汇储备(亿美元)
@@ -752,7 +722,7 @@ SUMMARY:17:00 ★★★ [镍] 英国至12月10日LME镍库存变化值(吨)
 UID:data-1189275@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国11月季调后CPI月率\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 0.00\n前值: 0.40 %
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国11月季调后CPI月率\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: -0.1\n前值: 0.40 %
 DTSTART:20261210T055000Z
 SUMMARY:21:30 ★★★★ [金银] 美国11月季调后CPI月率
 UID:data-1179529@econ-calendar
@@ -764,7 +734,7 @@ SUMMARY:21:30 ★★★ [金银] 美国11月季调后核心CPI月率
 UID:data-1179530@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国11月未季调CPI年率\n国家: 美国\n重要性: 5星\n----------------\n今值: --\n预测: 3.80\n前值: -- %
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国11月未季调CPI年率\n国家: 美国\n重要性: 5星\n----------------\n今值: --\n预测: 3.7\n前值: -- %
 DTSTART:20261210T061000Z
 SUMMARY:21:30 ★★★★★ [金银] 美国11月未季调CPI年率
 UID:data-1179531@econ-calendar
@@ -776,7 +746,7 @@ SUMMARY:21:30 ★★★ [金银] 美国11月未季调核心CPI年率
 UID:data-1179532@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国至12月5日当周初请失业金人数(万人)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: 18.1 万人
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国至12月5日当周初请失业金人数(万人)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 19\n前值: 18.1 万人
 DTSTART:20261210T063000Z
 SUMMARY:21:30 ★★★★ [黄金] 美国至12月5日当周初请失业金人数(万人)
 UID:data-1179534@econ-calendar
@@ -860,7 +830,7 @@ SUMMARY:01:00 ★★ [大豆] 全球12月2026/27市场年度全球大豆期末�
 UID:data-1188859@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 01:00\n项目: 全球12月2026/27市场年度全球玉米期末库存(亿吨)\n国家: 全球\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: 2.8194 亿吨
+DESCRIPTION:【经济数据】\n真实时间: 01:00\n项目: 全球12月2026/27市场年度全球玉米期末库存(亿吨)\n国家: 全球\n重要性: 3星\n----------------\n今值: --\n预测: 2.8253\n前值: 2.8194 亿吨
 DTSTART:20261211T010000Z
 SUMMARY:01:00 ★★★ [玉米] 全球12月2026/27市场年度全球玉米期末库存(亿吨)
 UID:data-1188860@econ-calendar
@@ -926,7 +896,7 @@ SUMMARY:01:00 ★★ [小麦] 美国12月2026/2027年度USDA小麦期末库存�
 UID:data-1188870@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 01:00\n项目: 美国12月2026/2027年度USDA大豆期末库存预估(亿蒲式耳)\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: 3 亿蒲式耳
+DESCRIPTION:【经济数据】\n真实时间: 01:00\n项目: 美国12月2026/2027年度USDA大豆期末库存预估(亿蒲式耳)\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: 2.99\n前值: 3 亿蒲式耳
 DTSTART:20261211T025000Z
 SUMMARY:01:00 ★★★ [大豆] 美国12月2026/2027年度USDA大豆期末库存预估(亿蒲式耳)
 UID:data-1188871@econ-calendar
