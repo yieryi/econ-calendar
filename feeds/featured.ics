@@ -8,7 +8,7 @@ SUMMARY:21:15 ★★★ [黄金] 美国至11月21日当周ADP就业人数周度�
 UID:data-1179476@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月4日当周EIA原油库存(万桶)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: 328.8 万桶
+DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月4日当周EIA原油库存(万桶)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 115.6\n前值: 328.8 万桶
 DTSTART:20261209T000000Z
 SUMMARY:23:30 ★★★★ [原油] 美国至12月4日当周EIA原油库存(万桶)
 UID:data-1179507@econ-calendar
@@ -132,5 +132,11 @@ DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国至12月26日
 DTSTART:20261231T001000Z
 SUMMARY:21:30 ★★★★ [黄金] 美国至12月26日当周初请失业金人数(万人)
 UID:data-1179876@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至1月1日当周EIA原油库存(万桶)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: -- 万桶
+DTSTART:20270106T000000Z
+SUMMARY:23:30 ★★★★ [原油] 美国至1月1日当周EIA原油库存(万桶)
+UID:data-1193506@econ-calendar
 END:VEVENT
 END:VCALENDAR

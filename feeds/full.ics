@@ -2,133 +2,31 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 中国11月外汇储备(亿美元)\n国家: 中国\n重要性: 3星\n----------------\n今值: --\n预测: 33900\n前值: 34051.8 亿美元
-DTSTART:20261207T000000Z
-SUMMARY:00:00 ★★★ [大宗商品] 中国11月外汇储备(亿美元)
-UID:data-1179453@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n真实时间: 00:00\n内容: Mysteel公布澳洲、巴西铁矿石发货量\n国家: 中国\n人物: --\n重要性: 2星
-DTSTART:20261207T001000Z
-SUMMARY:00:00 [大事] ★★ 中国 Mysteel公布澳洲、巴西铁矿石发货量
-UID:event-1189450@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n真实时间: 00:00\n内容: 北方港口铁矿到港量\n国家: 中国\n人物: --\n重要性: 2星
-DTSTART:20261207T002000Z
-SUMMARY:00:00 [大事] ★★ 中国 北方港口铁矿到港量
-UID:event-1189459@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 马来西亚12月1-5日SPPOMA马棕油产量预估\n国家: 马来西亚\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -9.71 %
-DTSTART:20261207T003000Z
-SUMMARY:00:00 ★★★ [马棕油] 马来西亚12月1-5日SPPOMA马棕油产量预估
-UID:data-1195410@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 07:00\n项目: 中国至12月7日钢银电商全国城市总库存量(万吨)\n国家: 中国\n重要性: 2星\n----------------\n今值: 769.58\n预测: --\n前值: 780.74 万吨
-DTSTART:20261207T004000Z
-SUMMARY:07:00 ★★ [螺纹钢] 中国至12月7日钢银电商全国城市总库存量(万吨)
-UID:data-1188915@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n真实时间: 09:20\n内容: 今日有2230亿元隔夜逆回购、5000亿元3个月期买断式逆回购到期，央行上周五已开展8000亿元买断式逆回购操作，期限为3个月。\n国家: 中国\n人物: --\n重要性: 2星
-DTSTART:20261207T005000Z
-SUMMARY:09:20 [大事] ★★ 中国 今日有2230亿元隔夜逆回购、5000亿元3个月期买断式...
-UID:event-1190078@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 13:00\n项目: 中国至12月4日菜粕周度库存(万吨)\n国家: 中国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: 2.44 万吨
-DTSTART:20261207T010000Z
-SUMMARY:13:00 ★★★ [菜粕] 中国至12月4日菜粕周度库存(万吨)
-UID:data-1189361@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 16:00\n项目: 中国至12月4日全国重点地区豆油商业库存(万吨)\n国家: 中国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: 148.25 万吨
-DTSTART:20261207T011000Z
-SUMMARY:16:00 ★★★ [豆油] 中国至12月4日全国重点地区豆油商业库存(万吨)
-UID:data-1188888@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 16:00\n项目: 中国至12月4日全国重点地区棕榈油商业库存(万吨)\n国家: 中国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: 123.52 万吨
-DTSTART:20261207T012000Z
-SUMMARY:16:00 ★★★ [棕榈油] 中国至12月4日全国重点地区棕榈油商业库存(万吨)
-UID:data-1188897@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 16:00\n项目: 中国至12月7日进口大豆港口库存(万吨)\n国家: 中国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: 927.92 万吨
-DTSTART:20261207T013000Z
-SUMMARY:16:00 ★★★ [大豆] 中国至12月7日进口大豆港口库存(万吨)
-UID:data-1188906@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月7日LME铅库存变化值(吨)\n国家: 英国\n重要性: 1星\n----------------\n今值: --\n预测: --\n前值: 350 吨
-DTSTART:20261207T014000Z
-SUMMARY:17:00 ★ [铅] 英国至12月7日LME铅库存变化值(吨)
-UID:data-1188924@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月7日LME铜库存变化值(吨)\n国家: 英国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -3700 吨
-DTSTART:20261207T015000Z
-SUMMARY:17:00 ★★★ [铜] 英国至12月7日LME铜库存变化值(吨)
-UID:data-1188933@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月7日LME铝合金库存变化值(吨)\n国家: 英国\n重要性: 1星\n----------------\n今值: --\n预测: --\n前值: 0 吨
-DTSTART:20261207T020000Z
-SUMMARY:17:00 ★ [铝合金] 英国至12月7日LME铝合金库存变化值(吨)
-UID:data-1188942@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月7日LME铝库存变化值(吨)\n国家: 英国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -225 吨
-DTSTART:20261207T021000Z
-SUMMARY:17:00 ★★★ [铝] 英国至12月7日LME铝库存变化值(吨)
-UID:data-1188951@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月7日LME锌库存变化值(吨)\n国家: 英国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: -175 吨
-DTSTART:20261207T022000Z
-SUMMARY:17:00 ★★ [锌] 英国至12月7日LME锌库存变化值(吨)
-UID:data-1188960@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月7日LME锡库存变化值(吨)\n国家: 英国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: -30 吨
-DTSTART:20261207T023000Z
-SUMMARY:17:00 ★★ [锡] 英国至12月7日LME锡库存变化值(吨)
-UID:data-1188969@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月7日LME镍库存变化值(吨)\n国家: 英国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -30 吨
-DTSTART:20261207T024000Z
-SUMMARY:17:00 ★★★ [镍] 英国至12月7日LME镍库存变化值(吨)
-UID:data-1188978@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 中国11月出口年率\n国家: 中国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: 28.70 %
+DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 中国11月出口年率\n国家: 中国\n重要性: 2星\n----------------\n今值: 23.4\n预测: --\n前值: 28.70 %
 DTSTART:20261208T000000Z
 SUMMARY:00:00 ★★ [大宗商品] 中国11月出口年率
 UID:data-1179483@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 中国11月进口年率\n国家: 中国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: 34.70 %
+DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 中国11月进口年率\n国家: 中国\n重要性: 2星\n----------------\n今值: 34.3\n预测: --\n前值: 34.70 %
 DTSTART:20261208T001000Z
 SUMMARY:00:00 ★★ [大宗商品] 中国11月进口年率
 UID:data-1179484@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 美国至12月3日玉米出口检验量(吨)\n国家: 美国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: 704960 吨
+DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 美国至12月3日玉米出口检验量(吨)\n国家: 美国\n重要性: 2星\n----------------\n今值: 1089341\n预测: --\n前值: 704960 吨
 DTSTART:20261208T002000Z
 SUMMARY:00:00 ★★ [美玉米] 美国至12月3日玉米出口检验量(吨)
 UID:data-1188987@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 美国至12月3日小麦出口检验量(吨)\n国家: 美国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: 129218 吨
+DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 美国至12月3日小麦出口检验量(吨)\n国家: 美国\n重要性: 2星\n----------------\n今值: 199407\n预测: --\n前值: 129218 吨
 DTSTART:20261208T003000Z
 SUMMARY:00:00 ★★ [美小麦] 美国至12月3日小麦出口检验量(吨)
 UID:data-1188996@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 美国至12月3日大豆出口检验量(吨)\n国家: 美国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: 1123659 吨
+DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 美国至12月3日大豆出口检验量(吨)\n国家: 美国\n重要性: 2星\n----------------\n今值: 1420216\n预测: --\n前值: 1123659 吨
 DTSTART:20261208T004000Z
 SUMMARY:00:00 ★★ [美大豆] 美国至12月3日大豆出口检验量(吨)
 UID:data-1189005@econ-calendar
@@ -152,31 +50,31 @@ SUMMARY:00:00 [大事] ★★ 巴西 巴西商贸部农产品、工业品出口�
 UID:event-1189486@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 美国11月纽约联储1年通胀预期\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: 3.91 %
+DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 美国11月纽约联储1年通胀预期\n国家: 美国\n重要性: 3星\n----------------\n今值: 3.5\n预测: --\n前值: 3.91 %
 DTSTART:20261208T012000Z
 SUMMARY:00:00 ★★★  美国11月纽约联储1年通胀预期
 UID:data-1190602@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 中国11月贸易帐(亿元)\n国家: 中国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: 7127.8 亿元
+DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 中国11月贸易帐(亿元)\n国家: 中国\n重要性: 3星\n----------------\n今值: 7910.3\n预测: --\n前值: 7127.8 亿元
 DTSTART:20261208T013000Z
 SUMMARY:00:00 ★★★ [大宗商品] 中国11月贸易帐(亿元)
 UID:data-1190728@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 中国11月出口总额(亿元)\n国家: 中国\n重要性: 1星\n----------------\n今值: --\n预测: --\n前值: 27905.5 亿元
+DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 中国11月出口总额(亿元)\n国家: 中国\n重要性: 1星\n----------------\n今值: 28907.9\n预测: --\n前值: 27905.5 亿元
 DTSTART:20261208T014000Z
 SUMMARY:00:00 ★ [大宗商品] 中国11月出口总额(亿元)
 UID:data-1190729@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 中国11月进口总额(亿元)\n国家: 中国\n重要性: 1星\n----------------\n今值: --\n预测: --\n前值: 20777.7 亿元
+DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 中国11月进口总额(亿元)\n国家: 中国\n重要性: 1星\n----------------\n今值: 20997.6\n预测: --\n前值: 20777.7 亿元
 DTSTART:20261208T015000Z
 SUMMARY:00:00 ★ [大宗商品] 中国11月进口总额(亿元)
 UID:data-1190730@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 中国11月以美元计算贸易帐(亿美元)\n国家: 中国\n重要性: 3星\n----------------\n今值: --\n预测: 1219\n前值: 1052.8 亿美元
+DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 中国11月以美元计算贸易帐(亿美元)\n国家: 中国\n重要性: 3星\n----------------\n今值: 1175.4\n预测: 1219\n前值: 1052.8 亿美元
 DTSTART:20261208T020000Z
 SUMMARY:00:00 ★★★ [大宗商品] 中国11月以美元计算贸易帐(亿美元)
 UID:data-1195400@econ-calendar
@@ -194,7 +92,7 @@ SUMMARY:11:30 [大事] ★★★ 澳大利亚 澳洲联储公布利率决议。
 UID:event-1148342@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 11:30\n项目: 澳大利亚至12月8日澳洲联储利率决定\n国家: 澳大利亚\n重要性: 3星\n----------------\n今值: --\n预测: 4.85\n前值: 4.85 %
+DESCRIPTION:【经济数据】\n真实时间: 11:30\n项目: 澳大利亚至12月8日澳洲联储利率决定\n国家: 澳大利亚\n重要性: 3星\n----------------\n今值: 4.85\n预测: 4.85\n前值: 4.85 %
 DTSTART:20261208T023000Z
 SUMMARY:11:30 ★★★ [澳元] 澳大利亚至12月8日澳洲联储利率决定
 UID:data-1179471@econ-calendar
@@ -212,43 +110,43 @@ SUMMARY:16:00 ★★★ [豆油] 中国至12月8日豆油港口库存(万吨)
 UID:data-1189014@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月8日LME铅库存变化值(吨)\n国家: 英国\n重要性: 1星\n----------------\n今值: --\n预测: --\n前值: -- 吨
+DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月8日LME铅库存变化值(吨)\n国家: 英国\n重要性: 1星\n----------------\n今值: --\n预测: --\n前值: -1275 吨
 DTSTART:20261208T030000Z
 SUMMARY:17:00 ★ [铅] 英国至12月8日LME铅库存变化值(吨)
 UID:data-1189023@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月8日LME铜库存变化值(吨)\n国家: 英国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- 吨
+DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月8日LME铜库存变化值(吨)\n国家: 英国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -3175 吨
 DTSTART:20261208T031000Z
 SUMMARY:17:00 ★★★ [铜] 英国至12月8日LME铜库存变化值(吨)
 UID:data-1189032@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月8日LME铝合金库存变化值(吨)\n国家: 英国\n重要性: 1星\n----------------\n今值: --\n预测: --\n前值: -- 吨
+DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月8日LME铝合金库存变化值(吨)\n国家: 英国\n重要性: 1星\n----------------\n今值: --\n预测: --\n前值: 0 吨
 DTSTART:20261208T032000Z
 SUMMARY:17:00 ★ [铝合金] 英国至12月8日LME铝合金库存变化值(吨)
 UID:data-1189041@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月8日LME铝库存变化值(吨)\n国家: 英国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- 吨
+DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月8日LME铝库存变化值(吨)\n国家: 英国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -250 吨
 DTSTART:20261208T033000Z
 SUMMARY:17:00 ★★★ [铝] 英国至12月8日LME铝库存变化值(吨)
 UID:data-1189050@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月8日LME锌库存变化值(吨)\n国家: 英国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: -- 吨
+DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月8日LME锌库存变化值(吨)\n国家: 英国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: 425 吨
 DTSTART:20261208T034000Z
 SUMMARY:17:00 ★★ [锌] 英国至12月8日LME锌库存变化值(吨)
 UID:data-1189059@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月8日LME锡库存变化值(吨)\n国家: 英国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: -- 吨
+DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月8日LME锡库存变化值(吨)\n国家: 英国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: -50 吨
 DTSTART:20261208T035000Z
 SUMMARY:17:00 ★★ [锡] 英国至12月8日LME锡库存变化值(吨)
 UID:data-1189068@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月8日LME镍库存变化值(吨)\n国家: 英国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- 吨
+DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月8日LME镍库存变化值(吨)\n国家: 英国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: 0 吨
 DTSTART:20261208T040000Z
 SUMMARY:17:00 ★★★ [镍] 英国至12月8日LME镍库存变化值(吨)
 UID:data-1189077@econ-calendar
@@ -308,19 +206,19 @@ SUMMARY:01:00 ★★ [原油] 美国12月EIA当年布伦特原油均价预期(�
 UID:data-1190734@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 05:30\n项目: 美国至12月4日当周API原油库存(万桶)\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -119.1 万桶
+DESCRIPTION:【经济数据】\n真实时间: 05:30\n项目: 美国至12月4日当周API原油库存(万桶)\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: 115.6\n前值: -119.1 万桶
 DTSTART:20261209T012000Z
 SUMMARY:05:30 ★★★ [原油] 美国至12月4日当周API原油库存(万桶)
 UID:data-1195339@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 05:30\n项目: 美国至12月4日当周API汽油库存(万桶)\n国家: 美国\n重要性: 1星\n----------------\n今值: --\n预测: --\n前值: 290.8 万桶
+DESCRIPTION:【经济数据】\n真实时间: 05:30\n项目: 美国至12月4日当周API汽油库存(万桶)\n国家: 美国\n重要性: 1星\n----------------\n今值: --\n预测: 169.4\n前值: 290.8 万桶
 DTSTART:20261209T013000Z
 SUMMARY:05:30 ★ [原油] 美国至12月4日当周API汽油库存(万桶)
 UID:data-1195340@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 05:30\n项目: 美国至12月4日当周API精炼油库存(万桶)\n国家: 美国\n重要性: 1星\n----------------\n今值: --\n预测: --\n前值: 160 万桶
+DESCRIPTION:【经济数据】\n真实时间: 05:30\n项目: 美国至12月4日当周API精炼油库存(万桶)\n国家: 美国\n重要性: 1星\n----------------\n今值: --\n预测: 162.4\n前值: 160 万桶
 DTSTART:20261209T014000Z
 SUMMARY:05:30 ★ [原油] 美国至12月4日当周API精炼油库存(万桶)
 UID:data-1195341@econ-calendar
@@ -356,164 +254,170 @@ SUMMARY:05:30 ★★ [原油] 美国至12月4日当周API投产原油量(万桶/
 UID:data-1195346@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 09:30\n项目: 中国11月PPI年率\n国家: 中国\n重要性: 2星\n----------------\n今值: --\n预测: 5.2\n前值: 5.70 %
+DESCRIPTION:【财经大事】\n真实时间: 09:20\n内容: 今日有1855亿元隔夜逆回购到期。\n国家: 中国\n人物: --\n重要性: 2星
 DTSTART:20261209T024000Z
+SUMMARY:09:20 [大事] ★★ 中国 今日有1855亿元隔夜逆回购到期。
+UID:event-1195473@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 09:30\n项目: 中国11月PPI年率\n国家: 中国\n重要性: 2星\n----------------\n今值: --\n预测: 5.2\n前值: 5.70 %
+DTSTART:20261209T025000Z
 SUMMARY:09:30 ★★ [大宗商品] 中国11月PPI年率
 UID:data-1179494@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 09:30\n项目: 中国11月CPI年率\n国家: 中国\n重要性: 3星\n----------------\n今值: --\n预测: 0.60\n前值: 0.70 %
-DTSTART:20261209T025000Z
+DTSTART:20261209T030000Z
 SUMMARY:09:30 ★★★ [大宗商品] 中国11月CPI年率
 UID:data-1179495@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 09:30\n项目: 中国11月PPI月率\n国家: 中国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: 0.7 %
-DTSTART:20261209T030000Z
+DTSTART:20261209T031000Z
 SUMMARY:09:30 ★★ [大宗商品] 中国11月PPI月率
 UID:data-1190737@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 09:30\n项目: 中国11月CPI月率\n国家: 中国\n重要性: 2星\n----------------\n今值: --\n预测: -0.2\n前值: 0 %
-DTSTART:20261209T031000Z
+DTSTART:20261209T032000Z
 SUMMARY:09:30 ★★ [大宗商品] 中国11月CPI月率
 UID:data-1190738@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月9日LME铅库存变化值(吨)\n国家: 英国\n重要性: 1星\n----------------\n今值: --\n预测: --\n前值: -- 吨
-DTSTART:20261209T032000Z
+DTSTART:20261209T033000Z
 SUMMARY:17:00 ★ [铅] 英国至12月9日LME铅库存变化值(吨)
 UID:data-1189086@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月9日LME铜库存变化值(吨)\n国家: 英国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- 吨
-DTSTART:20261209T033000Z
+DTSTART:20261209T034000Z
 SUMMARY:17:00 ★★★ [铜] 英国至12月9日LME铜库存变化值(吨)
 UID:data-1189095@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月9日LME铝合金库存变化值(吨)\n国家: 英国\n重要性: 1星\n----------------\n今值: --\n预测: --\n前值: -- 吨
-DTSTART:20261209T034000Z
+DTSTART:20261209T035000Z
 SUMMARY:17:00 ★ [铝合金] 英国至12月9日LME铝合金库存变化值(吨)
 UID:data-1189104@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月9日LME铝库存变化值(吨)\n国家: 英国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- 吨
-DTSTART:20261209T035000Z
+DTSTART:20261209T040000Z
 SUMMARY:17:00 ★★★ [铝] 英国至12月9日LME铝库存变化值(吨)
 UID:data-1189113@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月9日LME锌库存变化值(吨)\n国家: 英国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: -- 吨
-DTSTART:20261209T040000Z
+DTSTART:20261209T041000Z
 SUMMARY:17:00 ★★ [锌] 英国至12月9日LME锌库存变化值(吨)
 UID:data-1189122@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月9日LME锡库存变化值(吨)\n国家: 英国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: -- 吨
-DTSTART:20261209T041000Z
+DTSTART:20261209T042000Z
 SUMMARY:17:00 ★★ [锡] 英国至12月9日LME锡库存变化值(吨)
 UID:data-1189131@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 17:00\n项目: 英国至12月9日LME镍库存变化值(吨)\n国家: 英国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- 吨
-DTSTART:20261209T042000Z
+DTSTART:20261209T043000Z
 SUMMARY:17:00 ★★★ [镍] 英国至12月9日LME镍库存变化值(吨)
 UID:data-1189140@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月4日当周EIA原油库存(万桶)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: 328.8 万桶
-DTSTART:20261209T043000Z
+DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月4日当周EIA原油库存(万桶)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 115.6\n前值: 328.8 万桶
+DTSTART:20261209T044000Z
 SUMMARY:23:30 ★★★★ [原油] 美国至12月4日当周EIA原油库存(万桶)
 UID:data-1179507@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月4日当周EIA俄克拉荷马州库欣原油库存(万桶)\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -59 万桶
-DTSTART:20261209T044000Z
+DTSTART:20261209T045000Z
 SUMMARY:23:30 ★★★ [原油] 美国至12月4日当周EIA俄克拉荷马州库欣原油库存(万桶)
 UID:data-1179508@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月4日当周EIA汽油库存(万桶)\n国家: 美国\n重要性: 1星\n----------------\n今值: --\n预测: --\n前值: 113.8 万桶
-DTSTART:20261209T045000Z
+DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月4日当周EIA汽油库存(万桶)\n国家: 美国\n重要性: 1星\n----------------\n今值: --\n预测: 169.4\n前值: 113.8 万桶
+DTSTART:20261209T050000Z
 SUMMARY:23:30 ★ [原油] 美国至12月4日当周EIA汽油库存(万桶)
 UID:data-1179509@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月4日当周EIA精炼油库存(万桶)\n国家: 美国\n重要性: 1星\n----------------\n今值: --\n预测: --\n前值: 119.3 万桶
-DTSTART:20261209T050000Z
+DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月4日当周EIA精炼油库存(万桶)\n国家: 美国\n重要性: 1星\n----------------\n今值: --\n预测: 162.4\n前值: 119.3 万桶
+DTSTART:20261209T051000Z
 SUMMARY:23:30 ★ [原油] 美国至12月4日当周EIA精炼油库存(万桶)
 UID:data-1179510@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月4日当周EIA原油产量引伸需求数据(万桶/日)\n国家: 美国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: 1932.2 万桶/日
-DTSTART:20261209T051000Z
+DTSTART:20261209T052000Z
 SUMMARY:23:30 ★★  美国至12月4日当周EIA原油产量引伸需求数据(万桶/日)
 UID:data-1179511@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月4日当周EIA车用汽油总产量引伸需求数据(万桶/日)\n国家: 美国\n重要性: 1星\n----------------\n今值: --\n预测: --\n前值: 957.19 万桶/日
-DTSTART:20261209T052000Z
+DTSTART:20261209T053000Z
 SUMMARY:23:30 ★  美国至12月4日当周EIA车用汽油总产量引伸需求数据(万桶/日)
 UID:data-1179512@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月4日当周EIA蒸馏燃油产量引伸需求数据(万桶/日)\n国家: 美国\n重要性: 1星\n----------------\n今值: --\n预测: --\n前值: 545.06 万桶/日
-DTSTART:20261209T053000Z
+DTSTART:20261209T054000Z
 SUMMARY:23:30 ★  美国至12月4日当周EIA蒸馏燃油产量引伸需求数据(万桶/日)
 UID:data-1179513@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月4日当周EIA精炼厂设备利用率\n国家: 美国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: 97.8 %
-DTSTART:20261209T054000Z
+DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月4日当周EIA精炼厂设备利用率\n国家: 美国\n重要性: 2星\n----------------\n今值: --\n预测: 97.6\n前值: 97.8 %
+DTSTART:20261209T055000Z
 SUMMARY:23:30 ★★ [原油] 美国至12月4日当周EIA精炼厂设备利用率
 UID:data-1195181@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月4日当周EIA汽油产量(万桶/日)\n国家: 美国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: -3.4 万桶/日
-DTSTART:20261209T055000Z
+DTSTART:20261209T060000Z
 SUMMARY:23:30 ★★ [原油] 美国至12月4日当周EIA汽油产量(万桶/日)
 UID:data-1195182@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月4日当周EIA原油进口(万桶)\n国家: 美国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: -99.9 万桶
-DTSTART:20261209T060000Z
+DTSTART:20261209T061000Z
 SUMMARY:23:30 ★★ [原油] 美国至12月4日当周EIA原油进口(万桶)
 UID:data-1195183@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月4日当周EIA新配方汽油库存(万桶)\n国家: 美国\n重要性: 1星\n----------------\n今值: --\n预测: --\n前值: -1.1 万桶
-DTSTART:20261209T061000Z
+DTSTART:20261209T062000Z
 SUMMARY:23:30 ★ [原油] 美国至12月4日当周EIA新配方汽油库存(万桶)
 UID:data-1195184@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月4日当周EIA取暖油库存(万桶)\n国家: 美国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: 21.2 万桶
-DTSTART:20261209T062000Z
+DTSTART:20261209T063000Z
 SUMMARY:23:30 ★★ [原油] 美国至12月4日当周EIA取暖油库存(万桶)
 UID:data-1195185@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月4日当周EIA成品油进口(万桶/日)\n国家: 美国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: -9.1 万桶/日
-DTSTART:20261209T063000Z
+DTSTART:20261209T064000Z
 SUMMARY:23:30 ★★ [原油] 美国至12月4日当周EIA成品油进口(万桶/日)
 UID:data-1195186@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月4日当周EIA精炼油产量(万桶/日)\n国家: 美国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: 30.8 万桶/日
-DTSTART:20261209T064000Z
+DTSTART:20261209T065000Z
 SUMMARY:23:30 ★★ [原油] 美国至12月4日当周EIA精炼油产量(万桶/日)
 UID:data-1195187@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月4日当周EIA投产原油量(万桶/日)\n国家: 美国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: 5.9 万桶/日
-DTSTART:20261209T065000Z
+DTSTART:20261209T070000Z
 SUMMARY:23:30 ★★ [原油] 美国至12月4日当周EIA投产原油量(万桶/日)
 UID:data-1195188@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月4日当周EIA战略石油储备库存(万桶)\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -300.7 万桶
-DTSTART:20261209T070000Z
+DTSTART:20261209T071000Z
 SUMMARY:23:30 ★★★ [原油] 美国至12月4日当周EIA战略石油储备库存(万桶)
 UID:data-1195189@econ-calendar
 END:VEVENT
@@ -812,7 +716,7 @@ SUMMARY:00:00 [大事] ★ 美国 美棉On-Call周报
 UID:event-1189521@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 马来西亚12月1-10日SPPOMA马棕油产量预估\n国家: 马来西亚\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -26.05 %
+DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 马来西亚12月1-10日SPPOMA马棕油产量预估\n国家: 马来西亚\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -14.58 %
 DTSTART:20261211T002000Z
 SUMMARY:00:00 ★★★ [马棕油] 马来西亚12月1-10日SPPOMA马棕油产量预估
 UID:data-1195415@econ-calendar
@@ -1070,19 +974,19 @@ SUMMARY:07:00 ★★ [螺纹钢] 中国至12月14日钢银电商全国城市总�
 UID:data-1188916@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 16:00\n项目: 中国至12月11日全国重点地区豆油商业库存(万吨)\n国家: 中国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- 万吨
+DESCRIPTION:【经济数据】\n真实时间: 16:00\n项目: 中国至12月11日全国重点地区豆油商业库存(万吨)\n国家: 中国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: 148.74 万吨
 DTSTART:20261214T010000Z
 SUMMARY:16:00 ★★★ [豆油] 中国至12月11日全国重点地区豆油商业库存(万吨)
 UID:data-1188889@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 16:00\n项目: 中国至12月11日全国重点地区棕榈油商业库存(万吨)\n国家: 中国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- 万吨
+DESCRIPTION:【经济数据】\n真实时间: 16:00\n项目: 中国至12月11日全国重点地区棕榈油商业库存(万吨)\n国家: 中国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: 126.08 万吨
 DTSTART:20261214T011000Z
 SUMMARY:16:00 ★★★ [棕榈油] 中国至12月11日全国重点地区棕榈油商业库存(万吨)
 UID:data-1188898@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 16:00\n项目: 中国至12月14日进口大豆港口库存(万吨)\n国家: 中国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- 万吨
+DESCRIPTION:【经济数据】\n真实时间: 16:00\n项目: 中国至12月14日进口大豆港口库存(万吨)\n国家: 中国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: 954.82 万吨
 DTSTART:20261214T012000Z
 SUMMARY:16:00 ★★★ [大豆] 中国至12月14日进口大豆港口库存(万吨)
 UID:data-1188907@econ-calendar
@@ -1136,19 +1040,19 @@ SUMMARY:00:00 [大事] ★★★ 中国 国家能源局每月15日左右公布�
 UID:event-1149490@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 美国至12月10日玉米出口检验量(吨)\n国家: 美国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: -- 吨
+DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 美国至12月10日玉米出口检验量(吨)\n国家: 美国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: 1089341 吨
 DTSTART:20261215T001000Z
 SUMMARY:00:00 ★★ [美玉米] 美国至12月10日玉米出口检验量(吨)
 UID:data-1188988@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 美国至12月10日小麦出口检验量(吨)\n国家: 美国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: -- 吨
+DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 美国至12月10日小麦出口检验量(吨)\n国家: 美国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: 199407 吨
 DTSTART:20261215T002000Z
 SUMMARY:00:00 ★★ [美小麦] 美国至12月10日小麦出口检验量(吨)
 UID:data-1188997@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 美国至12月10日大豆出口检验量(吨)\n国家: 美国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: -- 吨
+DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 美国至12月10日大豆出口检验量(吨)\n国家: 美国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: 1420216 吨
 DTSTART:20261215T003000Z
 SUMMARY:00:00 ★★ [美大豆] 美国至12月10日大豆出口检验量(吨)
 UID:data-1189006@econ-calendar
@@ -2730,5 +2634,47 @@ DESCRIPTION:【财经大事】\n真实时间: 00:00\n内容: 沙特阿美在每�
 DTSTART:20270105T000000Z
 SUMMARY:00:00 [大事] ★★★ 沙特 沙特阿美在每月5日左右公布官方原油售价。
 UID:event-1194949@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至1月1日当周EIA原油库存(万桶)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: -- 万桶
+DTSTART:20270106T000000Z
+SUMMARY:23:30 ★★★★ [原油] 美国至1月1日当周EIA原油库存(万桶)
+UID:data-1193506@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至1月1日当周EIA俄克拉荷马州库欣原油库存(万桶)\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- 万桶
+DTSTART:20270106T001000Z
+SUMMARY:23:30 ★★★ [原油] 美国至1月1日当周EIA俄克拉荷马州库欣原油库存(万桶)
+UID:data-1193507@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至1月1日当周EIA汽油库存(万桶)\n国家: 美国\n重要性: 1星\n----------------\n今值: --\n预测: --\n前值: -- 万桶
+DTSTART:20270106T002000Z
+SUMMARY:23:30 ★ [原油] 美国至1月1日当周EIA汽油库存(万桶)
+UID:data-1193508@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至1月1日当周EIA精炼油库存(万桶)\n国家: 美国\n重要性: 1星\n----------------\n今值: --\n预测: --\n前值: -- 万桶
+DTSTART:20270106T003000Z
+SUMMARY:23:30 ★ [原油] 美国至1月1日当周EIA精炼油库存(万桶)
+UID:data-1193509@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至1月1日当周EIA原油产量引伸需求数据(万桶/日)\n国家: 美国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: -- 万桶/日
+DTSTART:20270106T004000Z
+SUMMARY:23:30 ★★  美国至1月1日当周EIA原油产量引伸需求数据(万桶/日)
+UID:data-1193510@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至1月1日当周EIA车用汽油总产量引伸需求数据(万桶/日)\n国家: 美国\n重要性: 1星\n----------------\n今值: --\n预测: --\n前值: -- 万桶/日
+DTSTART:20270106T005000Z
+SUMMARY:23:30 ★  美国至1月1日当周EIA车用汽油总产量引伸需求数据(万桶/日)
+UID:data-1193511@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至1月1日当周EIA蒸馏燃油产量引伸需求数据(万桶/日)\n国家: 美国\n重要性: 1星\n----------------\n今值: --\n预测: --\n前值: -- 万桶/日
+DTSTART:20270106T010000Z
+SUMMARY:23:30 ★  美国至1月1日当周EIA蒸馏燃油产量引伸需求数据(万桶/日)
+UID:data-1193512@econ-calendar
 END:VEVENT
 END:VCALENDAR
