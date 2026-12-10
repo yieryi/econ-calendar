@@ -2,25 +2,19 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月4日当周EIA原油库存(万桶)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 131.3\n前值: 328.8 万桶
-DTSTART:20261209T000000Z
-SUMMARY:23:30 ★★★★ [原油] 美国至12月4日当周EIA原油库存(万桶)
-UID:data-1179507@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:【财经大事】\n真实时间: 03:00\n内容: 美联储FOMC公布利率决议和经济预期摘要。\n国家: 美国\n人物: 美联储\n重要性: 5星
 DTSTART:20261210T000000Z
 SUMMARY:03:00 [大事] ★★★★★ 美国 美联储FOMC公布利率决议和经济预期摘要。
 UID:event-1082083@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 03:00\n项目: 美国至12月9日美联储利率决定(上限)\n国家: 美国\n重要性: 5星\n----------------\n今值: --\n预测: 4.25\n前值: 4.00 %
+DESCRIPTION:【经济数据】\n真实时间: 03:00\n项目: 美国至12月9日美联储利率决定(上限)\n国家: 美国\n重要性: 5星\n----------------\n今值: 4.25\n预测: 4.25\n前值: 4.00 %
 DTSTART:20261210T001000Z
 SUMMARY:03:00 ★★★★★ [黄金] 美国至12月9日美联储利率决定(上限)
 UID:data-1179514@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 03:00\n项目: 美国至12月9日美联储利率决定(下限)\n国家: 美国\n重要性: 2星\n----------------\n今值: --\n预测: 4.00\n前值: 3.75 %
+DESCRIPTION:【经济数据】\n真实时间: 03:00\n项目: 美国至12月9日美联储利率决定(下限)\n国家: 美国\n重要性: 2星\n----------------\n今值: 4\n预测: 4.00\n前值: 3.75 %
 DTSTART:20261210T002000Z
 SUMMARY:03:00 ★★ [黄金] 美国至12月9日美联储利率决定(下限)
 UID:data-1179515@econ-calendar
@@ -62,13 +56,13 @@ SUMMARY:21:15 ★★★ [黄金] 美国至11月28日当周ADP就业人数周度�
 UID:data-1179604@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国11月零售销售月率\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: 0.20 %
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国11月零售销售月率\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 0.00\n前值: 0.20 %
 DTSTART:20261216T000000Z
 SUMMARY:21:30 ★★★★ [黄金] 美国11月零售销售月率
 UID:data-1179664@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月11日当周EIA原油库存(万桶)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: -- 万桶
+DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月11日当周EIA原油库存(万桶)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: 236.1 万桶
 DTSTART:20261216T001000Z
 SUMMARY:23:30 ★★★★ [原油] 美国至12月11日当周EIA原油库存(万桶)
 UID:data-1179675@econ-calendar
@@ -138,5 +132,17 @@ DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国至1月2日�
 DTSTART:20270107T000000Z
 SUMMARY:21:30 ★★★★ [黄金] 美国至1月2日当周初请失业金人数(万人)
 UID:data-1193532@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国12月季调后非农就业人口(万人)\n国家: 美国\n重要性: 5星\n----------------\n今值: --\n预测: --\n前值: -0.6 万人
+DTSTART:20270108T000000Z
+SUMMARY:21:30 ★★★★★ [金银] 美国12月季调后非农就业人口(万人)
+UID:data-1193568@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国12月失业率\n国家: 美国\n重要性: 5星\n----------------\n今值: --\n预测: --\n前值: 4 %
+DTSTART:20270108T001000Z
+SUMMARY:21:30 ★★★★★ [金银] 美国12月失业率
+UID:data-1193579@econ-calendar
 END:VEVENT
 END:VCALENDAR
