@@ -2,52 +2,16 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n真实时间: 03:00\n内容: 美联储FOMC公布利率决议和经济预期摘要。\n国家: 美国\n人物: 美联储\n重要性: 5星
-DTSTART:20261210T000000Z
-SUMMARY:03:00 [大事] ★★★★★ 美国 美联储FOMC公布利率决议和经济预期摘要。
-UID:event-1082083@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 03:00\n项目: 美国至12月9日美联储利率决定(上限)\n国家: 美国\n重要性: 5星\n----------------\n今值: 4.25\n预测: 4.25\n前值: 4.00 %
-DTSTART:20261210T001000Z
-SUMMARY:03:00 ★★★★★ [黄金] 美国至12月9日美联储利率决定(上限)
-UID:data-1179514@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 03:00\n项目: 美国至12月9日美联储利率决定(下限)\n国家: 美国\n重要性: 2星\n----------------\n今值: 4\n预测: 4.00\n前值: 3.75 %
-DTSTART:20261210T002000Z
-SUMMARY:03:00 ★★ [黄金] 美国至12月9日美联储利率决定(下限)
-UID:data-1179515@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n真实时间: 03:30\n内容: 美联储主席沃什召开货币政策新闻发布会。[同传]\n国家: 美国\n人物: --\n重要性: 5星
-DTSTART:20261210T003000Z
-SUMMARY:03:30 [大事] ★★★★★ 美国 美联储主席沃什召开货币政策新闻发布会。[同传]
-UID:event-1148303@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国11月季调后CPI月率\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: -0.1\n前值: 0.40 %
-DTSTART:20261210T004000Z
-SUMMARY:21:30 ★★★★ [金银] 美国11月季调后CPI月率
-UID:data-1179529@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国11月未季调CPI年率\n国家: 美国\n重要性: 5星\n----------------\n今值: --\n预测: 3.7\n前值: -- %
-DTSTART:20261210T005000Z
-SUMMARY:21:30 ★★★★★ [金银] 美国11月未季调CPI年率
-UID:data-1179531@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国至12月5日当周初请失业金人数(万人)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 19.1\n前值: 18.1 万人
-DTSTART:20261210T010000Z
-SUMMARY:21:30 ★★★★ [黄金] 美国至12月5日当周初请失业金人数(万人)
-UID:data-1179534@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 中国11月全社会用电量同比\n国家: 中国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: 1.6 %
 DTSTART:20261214T000000Z
 SUMMARY:00:00 ★★★★ [大宗商品] 中国11月全社会用电量同比
 UID:data-1185431@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【财经大事】\n真实时间: 00:00\n内容: 美国总统特朗普在佛罗里达州迈阿密主持召开二十国集团（G20）领导人峰会，至12月15日。\n国家: 美国\n人物: --\n重要性: 4星
+DTSTART:20261214T001000Z
+SUMMARY:00:00 [大事] ★★★★ 美国 美国总统特朗普在佛罗里达州迈阿密主持召开二十国集团（G2...
+UID:event-1195491@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 21:15\n项目: 美国至11月28日当周ADP就业人数周度变动(万人)\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: 0.9 万人
@@ -68,8 +32,14 @@ SUMMARY:23:30 ★★★★ [原油] 美国至12月11日当周EIA原油库存(万
 UID:data-1179675@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国至12月12日当周初请失业金人数(万人)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: -- 万人
+DESCRIPTION:【财经大事】\n真实时间: 21:15\n内容: 欧洲央行公布利率决议。\n国家: 德国\n人物: 欧洲央行\n重要性: 4星
 DTSTART:20261217T000000Z
+SUMMARY:21:15 [大事] ★★★★ 德国 欧洲央行公布利率决议。
+UID:event-1089807@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国至12月12日当周初请失业金人数(万人)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 19.1\n前值: 19.3 万人
+DTSTART:20261217T001000Z
 SUMMARY:21:30 ★★★★ [黄金] 美国至12月12日当周初请失业金人数(万人)
 UID:data-1179711@econ-calendar
 END:VEVENT
