@@ -2,30 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 02:00\n项目: 美国至12月11日当周总钻井总数(口)\n国家: 美国\n重要性: 2星\n----------------\n今值: 608\n预测: --\n前值: 607 口
-DTSTART:20261212T000000Z
-SUMMARY:02:00 ★★ [油气] 美国至12月11日当周总钻井总数(口)
-UID:data-1179557@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 02:00\n项目: 美国至12月11日当周天然气钻井总数(口)\n国家: 美国\n重要性: 1星\n----------------\n今值: 126\n预测: --\n前值: 127 口
-DTSTART:20261212T001000Z
-SUMMARY:02:00 ★ [天然气] 美国至12月11日当周天然气钻井总数(口)
-UID:data-1179558@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 02:00\n项目: 美国至12月11日当周石油钻井总数(口)\n国家: 美国\n重要性: 3星\n----------------\n今值: 472\n预测: --\n前值: 470 口
-DTSTART:20261212T002000Z
-SUMMARY:02:00 ★★★ [原油] 美国至12月11日当周石油钻井总数(口)
-UID:data-1179559@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n真实时间: 04:30\n内容: CFTC公布周度持仓报告。\n国家: 美国\n人物: --\n重要性: 2星
-DTSTART:20261212T003000Z
-SUMMARY:04:30 [大事] ★★ 美国 CFTC公布周度持仓报告。
-UID:event-1148598@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:【财经大事】\n真实时间: 00:00\n内容: 欧佩克公布月度原油市场报告（月报具体公布时间待定，一般于北京时间18-21点左右公布）。\n国家: 奥地利\n人物: --\n重要性: 3星
 DTSTART:20261214T000000Z
 SUMMARY:00:00 [大事] ★★★ 奥地利 欧佩克公布月度原油市场报告（月报具体公布时间待定，一般于...
