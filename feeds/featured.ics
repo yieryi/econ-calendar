@@ -50,7 +50,7 @@ SUMMARY:21:15 ★★★ [黄金] 美国至12月5日当周ADP就业人数周度�
 UID:data-1179774@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国11月核心PCE物价指数年率\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: 3.30 %
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国11月核心PCE物价指数年率\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 3.3\n前值: 3.30 %
 DTSTART:20261223T000000Z
 SUMMARY:21:30 ★★★★ [黄金] 美国11月核心PCE物价指数年率
 UID:data-1179796@econ-calendar
@@ -92,8 +92,20 @@ SUMMARY:21:30 ★★★★ [黄金] 美国至12月26日当周初请失业金人�
 UID:data-1179876@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至1月1日当周EIA原油库存(万桶)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: -- 万桶
+DESCRIPTION:【经济数据】\n真实时间: 23:00\n项目: 美国12月ISM制造业PMI\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: 55.4 --
+DTSTART:20270105T000000Z
+SUMMARY:23:00 ★★★★ [黄金] 美国12月ISM制造业PMI
+UID:data-1195632@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 21:15\n项目: 美国12月ADP就业人数(万人)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: 7.6 万人
 DTSTART:20270106T000000Z
+SUMMARY:21:15 ★★★★ [黄金] 美国12月ADP就业人数(万人)
+UID:data-1195645@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至1月1日当周EIA原油库存(万桶)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: -- 万桶
+DTSTART:20270106T001000Z
 SUMMARY:23:30 ★★★★ [原油] 美国至1月1日当周EIA原油库存(万桶)
 UID:data-1193506@econ-calendar
 END:VEVENT
@@ -110,9 +122,15 @@ SUMMARY:21:30 ★★★★★ [金银] 美国12月季调后非农就业人口(�
 UID:data-1193568@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国12月失业率\n国家: 美国\n重要性: 5星\n----------------\n今值: --\n预测: --\n前值: 4 %
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国12月失业率\n国家: 美国\n重要性: 5星\n----------------\n今值: --\n预测: --\n前值: 4.00 %
 DTSTART:20270108T001000Z
 SUMMARY:21:30 ★★★★★ [金银] 美国12月失业率
 UID:data-1193579@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 21:15\n项目: 美国至12月26日当周ADP就业人数周度变动(万人)\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- 万人
+DTSTART:20270112T000000Z
+SUMMARY:21:15 ★★★ [黄金] 美国至12月26日当周ADP就业人数周度变动(万人)
+UID:data-1195668@econ-calendar
 END:VEVENT
 END:VCALENDAR
