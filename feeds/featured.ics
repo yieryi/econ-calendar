@@ -2,16 +2,10 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n真实时间: 21:15\n内容: 欧洲央行公布利率决议。\n国家: 德国\n人物: 欧洲央行\n重要性: 4星
-DTSTART:20261217T000000Z
-SUMMARY:21:15 [大事] ★★★★ 德国 欧洲央行公布利率决议。
-UID:event-1089807@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国至12月12日当周初请失业金人数(万人)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 19.5\n前值: 19.3 万人
-DTSTART:20261217T001000Z
-SUMMARY:21:30 ★★★★ [黄金] 美国至12月12日当周初请失业金人数(万人)
-UID:data-1179711@econ-calendar
+DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 中国11月全社会用电量同比\n国家: 中国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: 1.6 %
+DTSTART:20261218T000000Z
+SUMMARY:00:00 ★★★★ [大宗商品] 中国11月全社会用电量同比
+UID:data-1185431@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 21:15\n项目: 美国至12月5日当周ADP就业人数周度变动(万人)\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: 0.125 万人
@@ -20,25 +14,25 @@ SUMMARY:21:15 ★★★ [黄金] 美国至12月5日当周ADP就业人数周度�
 UID:data-1179774@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国11月核心PCE物价指数年率\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 3.3\n前值: 3.30 %
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国11月核心PCE物价指数年率\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 3.30\n前值: 3.30 %
 DTSTART:20261223T000000Z
 SUMMARY:21:30 ★★★★ [黄金] 美国11月核心PCE物价指数年率
 UID:data-1179796@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国第三季度实际个人消费支出季率初值\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: 4.20 %
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国第三季度实际个人消费支出季率初值\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: 4.00\n前值: 4.20 %
 DTSTART:20261223T001000Z
 SUMMARY:21:30 ★★★ [黄金] 美国第三季度实际个人消费支出季率初值
 UID:data-1179798@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月18日当周EIA原油库存(万桶)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 86\n前值: -207.4 万桶
+DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月18日当周EIA原油库存(万桶)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: -207.4 万桶
 DTSTART:20261223T002000Z
 SUMMARY:23:30 ★★★★ [原油] 美国至12月18日当周EIA原油库存(万桶)
 UID:data-1179806@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国至12月19日当周初请失业金人数(万人)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: -- 万人
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国至12月19日当周初请失业金人数(万人)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 19.5\n前值: 18.1 万人
 DTSTART:20261224T000000Z
 SUMMARY:21:30 ★★★★ [黄金] 美国至12月19日当周初请失业金人数(万人)
 UID:data-1179820@econ-calendar
@@ -128,7 +122,7 @@ SUMMARY:21:30 ★★★★ [黄金] 美国至1月9日当周初请失业金人数
 UID:data-1193647@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国12月零售销售月率\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: 0 %
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国12月零售销售月率\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: 0.00 %
 DTSTART:20270115T000000Z
 SUMMARY:21:30 ★★★★ [黄金] 美国12月零售销售月率
 UID:data-1193686@econ-calendar
