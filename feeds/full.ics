@@ -2,13 +2,13 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 09:30\n项目: 中国11月今年迄今规模以上工业企业利润年率\n国家: 中国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: 16.00 %
+DESCRIPTION:【经济数据】\n真实时间: 09:30\n项目: 中国11月今年迄今规模以上工业企业利润年率\n国家: 中国\n重要性: 2星\n----------------\n今值: 14.8\n预测: --\n前值: 16.00 %
 DTSTART:20261227T000000Z
 SUMMARY:09:30 ★★  中国11月今年迄今规模以上工业企业利润年率
 UID:data-1179829@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 09:30\n项目: 中国11月规模以上工业企业利润年率\n国家: 中国\n重要性: 1星\n----------------\n今值: --\n预测: --\n前值: 20.10 %
+DESCRIPTION:【经济数据】\n真实时间: 09:30\n项目: 中国11月规模以上工业企业利润年率\n国家: 中国\n重要性: 1星\n----------------\n今值: 4.9\n预测: --\n前值: 20.10 %
 DTSTART:20261227T001000Z
 SUMMARY:09:30 ★ [大宗商品] 中国11月规模以上工业企业利润年率
 UID:data-1179830@econ-calendar
@@ -1104,5 +1104,11 @@ DESCRIPTION:【财经大事】\n真实时间: 04:30\n内容: CFTC公布半周度
 DTSTART:20270123T003000Z
 SUMMARY:04:30 [大事] ★★ 美国 CFTC公布半周度持仓报告。
 UID:event-1197869@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国1月达拉斯联储商业活动指数\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- --
+DTSTART:20270125T000000Z
+SUMMARY:23:30 ★★★ [金银] 美国1月达拉斯联储商业活动指数
+UID:data-1195724@econ-calendar
 END:VEVENT
 END:VCALENDAR
