@@ -2,18 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 09:30\n项目: 中国11月今年迄今规模以上工业企业利润年率\n国家: 中国\n重要性: 2星\n----------------\n今值: 14.8\n预测: --\n前值: 16.00 %
-DTSTART:20261227T000000Z
-SUMMARY:09:30 ★★  中国11月今年迄今规模以上工业企业利润年率
-UID:data-1179829@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 09:30\n项目: 中国11月规模以上工业企业利润年率\n国家: 中国\n重要性: 1星\n----------------\n今值: 4.9\n预测: --\n前值: 20.10 %
-DTSTART:20261227T001000Z
-SUMMARY:09:30 ★ [大宗商品] 中国11月规模以上工业企业利润年率
-UID:data-1179830@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:【财经大事】\n真实时间: 00:00\n内容: Mysteel公布澳洲、巴西铁矿石发货量\n国家: 中国\n人物: --\n重要性: 2星
 DTSTART:20261228T000000Z
 SUMMARY:00:00 [大事] ★★ 中国 Mysteel公布澳洲、巴西铁矿石发货量
@@ -26,7 +14,7 @@ SUMMARY:00:00 [大事] ★★ 中国 北方港口铁矿到港量
 UID:event-1189462@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 07:00\n项目: 中国至12月28日钢银电商全国城市总库存量(万吨)\n国家: 中国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: 736.16 万吨
+DESCRIPTION:【经济数据】\n真实时间: 07:00\n项目: 中国至12月28日钢银电商全国城市总库存量(万吨)\n国家: 中国\n重要性: 2星\n----------------\n今值: 725.46\n预测: --\n前值: 736.16 万吨
 DTSTART:20261228T002000Z
 SUMMARY:07:00 ★★ [螺纹钢] 中国至12月28日钢银电商全国城市总库存量(万吨)
 UID:data-1188918@econ-calendar
@@ -140,9 +128,9 @@ SUMMARY:00:00 [大事] ★★ 巴西 巴西商贸部农产品、工业品出口�
 UID:event-1189489@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n真实时间: 09:20\n内容: 今日有4000亿元14天期逆回购到期。\n国家: 中国\n人物: --\n重要性: 2星
+DESCRIPTION:【财经大事】\n真实时间: 09:20\n内容: 今日有4000亿元14天期逆回购和560亿元隔夜逆回购到期。\n国家: 中国\n人物: --\n重要性: 2星
 DTSTART:20261229T010000Z
-SUMMARY:09:20 [大事] ★★ 中国 今日有4000亿元14天期逆回购到期。
+SUMMARY:09:20 [大事] ★★ 中国 今日有4000亿元14天期逆回购和560亿元隔夜逆回购到...
 UID:event-1197837@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
@@ -590,7 +578,7 @@ SUMMARY:08:00 ★ [全球经济] 韩国12月出口年率
 UID:data-1193440@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 09:45\n项目: 中国12月RatingDog制造业PMI\n国家: 中国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: 51.6 --
+DESCRIPTION:【经济数据】\n真实时间: 09:45\n项目: 中国12月RatingDog制造业PMI\n国家: 中国\n重要性: 3星\n----------------\n今值: --\n预测: 51.3\n前值: 51.6 --
 DTSTART:20270104T000000Z
 SUMMARY:09:45 ★★★ [大宗商品] 中国12月RatingDog制造业PMI
 UID:data-1195622@econ-calendar
@@ -614,7 +602,7 @@ SUMMARY:04:30 [大事] ★★ 美国 CFTC公布半周度持仓报告。
 UID:event-1197863@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 23:00\n项目: 美国12月ISM制造业PMI\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: 55.4 --
+DESCRIPTION:【经济数据】\n真实时间: 23:00\n项目: 美国12月ISM制造业PMI\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 55\n前值: 55.4 --
 DTSTART:20270105T002000Z
 SUMMARY:23:00 ★★★★ [黄金] 美国12月ISM制造业PMI
 UID:data-1195632@econ-calendar
@@ -632,7 +620,7 @@ SUMMARY:09:45 ★★ [大宗商品] 中国12月RatingDog综合PMI
 UID:data-1195642@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:15\n项目: 美国12月ADP就业人数(万人)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: 7.6 万人
+DESCRIPTION:【经济数据】\n真实时间: 21:15\n项目: 美国12月ADP就业人数(万人)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 4\n前值: 7.6 万人
 DTSTART:20270106T002000Z
 SUMMARY:21:15 ★★★★ [黄金] 美国12月ADP就业人数(万人)
 UID:data-1195645@econ-calendar
@@ -710,7 +698,7 @@ SUMMARY:21:30 ★★★★ [黄金] 美国至1月2日当周初请失业金人数
 UID:data-1193532@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 23:00\n项目: 美国12月ISM非制造业PMI\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: 55.8 --
+DESCRIPTION:【经济数据】\n真实时间: 23:00\n项目: 美国12月ISM非制造业PMI\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: 55.3\n前值: 55.8 --
 DTSTART:20270107T003000Z
 SUMMARY:23:00 ★★★ [金银] 美国12月ISM非制造业PMI
 UID:data-1195654@econ-calendar
@@ -722,13 +710,13 @@ SUMMARY:23:30 ★★★ [天然气] 美国至1月1日当周EIA天然气库存(�
 UID:data-1195655@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国12月季调后非农就业人口(万人)\n国家: 美国\n重要性: 5星\n----------------\n今值: --\n预测: --\n前值: -0.6 万人
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国12月季调后非农就业人口(万人)\n国家: 美国\n重要性: 5星\n----------------\n今值: --\n预测: 7\n前值: -0.6 万人
 DTSTART:20270108T000000Z
 SUMMARY:21:30 ★★★★★ [金银] 美国12月季调后非农就业人口(万人)
 UID:data-1193568@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国12月失业率\n国家: 美国\n重要性: 5星\n----------------\n今值: --\n预测: --\n前值: 4.00 %
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国12月失业率\n国家: 美国\n重要性: 5星\n----------------\n今值: --\n预测: 4.1\n前值: 4.00 %
 DTSTART:20270108T001000Z
 SUMMARY:21:30 ★★★★★ [金银] 美国12月失业率
 UID:data-1193579@econ-calendar
@@ -1110,5 +1098,11 @@ DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国1月达拉斯
 DTSTART:20270125T000000Z
 SUMMARY:23:30 ★★★ [金银] 美国1月达拉斯联储商业活动指数
 UID:data-1195724@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 21:15\n项目: 美国至1月9日当周ADP就业人数周度变动(万人)\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- 万人
+DTSTART:20270126T000000Z
+SUMMARY:21:15 ★★★ [黄金] 美国至1月9日当周ADP就业人数周度变动(万人)
+UID:data-1195728@econ-calendar
 END:VEVENT
 END:VCALENDAR
