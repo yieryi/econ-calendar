@@ -115,4 +115,10 @@ DTSTART:20270126T000000Z
 SUMMARY:21:15 ★★★ [黄金] 美国至1月9日当周ADP就业人数周度变动(万人)
 UID:data-1195728@econ-calendar
 END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至1月22日当周EIA原油库存(万桶)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: -- 万桶
+DTSTART:20270127T000000Z
+SUMMARY:23:30 ★★★★ [原油] 美国至1月22日当周EIA原油库存(万桶)
+UID:data-1193867@econ-calendar
+END:VEVENT
 END:VCALENDAR
