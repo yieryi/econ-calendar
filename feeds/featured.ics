@@ -2,7 +2,7 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月25日当周EIA原油库存(万桶)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: -76.4\n前值: 82.8 万桶
+DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月25日当周EIA原油库存(万桶)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: -210\n前值: 82.8 万桶
 DTSTART:20261230T000000Z
 SUMMARY:23:30 ★★★★ [原油] 美国至12月25日当周EIA原油库存(万桶)
 UID:data-1179857@econ-calendar
@@ -120,5 +120,47 @@ DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至1月22日�
 DTSTART:20270127T000000Z
 SUMMARY:23:30 ★★★★ [原油] 美国至1月22日当周EIA原油库存(万桶)
 UID:data-1193867@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 03:00\n项目: 美国至1月27日美联储利率决定(上限)\n国家: 美国\n重要性: 5星\n----------------\n今值: --\n预测: --\n前值: 4.25 %
+DTSTART:20270128T000000Z
+SUMMARY:03:00 ★★★★★ [黄金] 美国至1月27日美联储利率决定(上限)
+UID:data-1193876@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 03:00\n项目: 美国至1月27日美联储利率决定(下限)\n国家: 美国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: 4.00 %
+DTSTART:20270128T001000Z
+SUMMARY:03:00 ★★ [黄金] 美国至1月27日美联储利率决定(下限)
+UID:data-1193877@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国12月核心PCE物价指数年率\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: 3.4 %
+DTSTART:20270128T002000Z
+SUMMARY:21:30 ★★★★ [黄金] 美国12月核心PCE物价指数年率
+UID:data-1193897@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国第四季度实际GDP年化季率初值\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- %
+DTSTART:20270128T003000Z
+SUMMARY:21:30 ★★★ [黄金] 美国第四季度实际GDP年化季率初值
+UID:data-1193898@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国第四季度实际个人消费支出季率初值\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- %
+DTSTART:20270128T004000Z
+SUMMARY:21:30 ★★★ [黄金] 美国第四季度实际个人消费支出季率初值
+UID:data-1193899@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国至1月23日当周初请失业金人数(万人)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: -- 万人
+DTSTART:20270128T005000Z
+SUMMARY:21:30 ★★★★ [黄金] 美国至1月23日当周初请失业金人数(万人)
+UID:data-1193901@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国第四季度核心PCE物价指数年化季率初值\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- %
+DTSTART:20270128T010000Z
+SUMMARY:21:30 ★★★ [黄金] 美国第四季度核心PCE物价指数年化季率初值
+UID:data-1193902@econ-calendar
 END:VEVENT
 END:VCALENDAR
