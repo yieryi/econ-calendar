@@ -2,12 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至12月25日当周EIA原油库存(万桶)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: -210\n前值: 82.8 万桶
-DTSTART:20261230T000000Z
-SUMMARY:23:30 ★★★★ [原油] 美国至12月25日当周EIA原油库存(万桶)
-UID:data-1179857@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:【财经大事】\n真实时间: 03:00\n内容: 美联储公布货币政策会议纪要。\n国家: 美国\n人物: 美联储\n重要性: 4星
 DTSTART:20261231T000000Z
 SUMMARY:03:00 [大事] ★★★★ 美国 美联储公布货币政策会议纪要。
@@ -20,19 +14,19 @@ SUMMARY:21:30 ★★★★ [黄金] 美国至12月26日当周初请失业金人�
 UID:data-1179876@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 23:00\n项目: 美国12月ISM制造业PMI\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 55\n前值: 55.4 --
+DESCRIPTION:【经济数据】\n真实时间: 23:00\n项目: 美国12月ISM制造业PMI\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 55.1\n前值: 55.4 --
 DTSTART:20270105T000000Z
 SUMMARY:23:00 ★★★★ [黄金] 美国12月ISM制造业PMI
 UID:data-1195632@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:15\n项目: 美国12月ADP就业人数(万人)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 4\n前值: 7.6 万人
+DESCRIPTION:【经济数据】\n真实时间: 21:15\n项目: 美国12月ADP就业人数(万人)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 4.5\n前值: 7.6 万人
 DTSTART:20270106T000000Z
 SUMMARY:21:15 ★★★★ [黄金] 美国12月ADP就业人数(万人)
 UID:data-1195645@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至1月1日当周EIA原油库存(万桶)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: -- 万桶
+DESCRIPTION:【经济数据】\n真实时间: 23:30\n项目: 美国至1月1日当周EIA原油库存(万桶)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: -210\n前值: 496 万桶
 DTSTART:20270106T001000Z
 SUMMARY:23:30 ★★★★ [原油] 美国至1月1日当周EIA原油库存(万桶)
 UID:data-1193506@econ-calendar
@@ -44,13 +38,13 @@ SUMMARY:21:30 ★★★★ [黄金] 美国至1月2日当周初请失业金人数
 UID:data-1193532@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国12月季调后非农就业人口(万人)\n国家: 美国\n重要性: 5星\n----------------\n今值: --\n预测: 7\n前值: -0.6 万人
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国12月季调后非农就业人口(万人)\n国家: 美国\n重要性: 5星\n----------------\n今值: --\n预测: 6.7\n前值: -0.6 万人
 DTSTART:20270108T000000Z
 SUMMARY:21:30 ★★★★★ [金银] 美国12月季调后非农就业人口(万人)
 UID:data-1193568@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国12月失业率\n国家: 美国\n重要性: 5星\n----------------\n今值: --\n预测: 4.1\n前值: 4.00 %
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国12月失业率\n国家: 美国\n重要性: 5星\n----------------\n今值: --\n预测: 4.10\n前值: 4.00 %
 DTSTART:20270108T001000Z
 SUMMARY:21:30 ★★★★★ [金银] 美国12月失业率
 UID:data-1193579@econ-calendar
@@ -92,6 +86,12 @@ SUMMARY:21:30 ★★★★ [黄金] 美国12月零售销售月率
 UID:data-1193686@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 10:00\n项目: 中国第四季度全年GDP增速\n国家: 中国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: 5 %
+DTSTART:20270118T000000Z
+SUMMARY:10:00 ★★★★ [大宗商品] 中国第四季度全年GDP增速
+UID:data-1198685@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 21:15\n项目: 美国至1月2日当周ADP就业人数周度变动(万人)\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- 万人
 DTSTART:20270119T000000Z
 SUMMARY:21:15 ★★★ [黄金] 美国至1月2日当周ADP就业人数周度变动(万人)
@@ -122,31 +122,31 @@ SUMMARY:23:30 ★★★★ [原油] 美国至1月22日当周EIA原油库存(万�
 UID:data-1193867@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 03:00\n项目: 美国至1月27日美联储利率决定(上限)\n国家: 美国\n重要性: 5星\n----------------\n今值: --\n预测: --\n前值: 4.25 %
+DESCRIPTION:【经济数据】\n真实时间: 03:00\n项目: 美国至1月27日美联储利率决定(上限)\n国家: 美国\n重要性: 5星\n----------------\n今值: --\n预测: 4.50\n前值: 4.25 %
 DTSTART:20270128T000000Z
 SUMMARY:03:00 ★★★★★ [黄金] 美国至1月27日美联储利率决定(上限)
 UID:data-1193876@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 03:00\n项目: 美国至1月27日美联储利率决定(下限)\n国家: 美国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: 4.00 %
+DESCRIPTION:【经济数据】\n真实时间: 03:00\n项目: 美国至1月27日美联储利率决定(下限)\n国家: 美国\n重要性: 2星\n----------------\n今值: --\n预测: 4.25\n前值: 4.00 %
 DTSTART:20270128T001000Z
 SUMMARY:03:00 ★★ [黄金] 美国至1月27日美联储利率决定(下限)
 UID:data-1193877@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国12月核心PCE物价指数年率\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: 3.4 %
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国12月核心PCE物价指数年率\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: 3.40 %
 DTSTART:20270128T002000Z
 SUMMARY:21:30 ★★★★ [黄金] 美国12月核心PCE物价指数年率
 UID:data-1193897@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国第四季度实际GDP年化季率初值\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- %
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国第四季度实际GDP年化季率初值\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: 4.30 %
 DTSTART:20270128T003000Z
 SUMMARY:21:30 ★★★ [黄金] 美国第四季度实际GDP年化季率初值
 UID:data-1193898@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国第四季度实际个人消费支出季率初值\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- %
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国第四季度实际个人消费支出季率初值\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: 3.90 %
 DTSTART:20270128T004000Z
 SUMMARY:21:30 ★★★ [黄金] 美国第四季度实际个人消费支出季率初值
 UID:data-1193899@econ-calendar
@@ -158,7 +158,7 @@ SUMMARY:21:30 ★★★★ [黄金] 美国至1月23日当周初请失业金人�
 UID:data-1193901@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国第四季度核心PCE物价指数年化季率初值\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -- %
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国第四季度核心PCE物价指数年化季率初值\n国家: 美国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: 2.60 %
 DTSTART:20270128T010000Z
 SUMMARY:21:30 ★★★ [黄金] 美国第四季度核心PCE物价指数年化季率初值
 UID:data-1193902@econ-calendar
