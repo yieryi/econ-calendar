@@ -2,18 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n真实时间: 03:00\n内容: 美联储公布货币政策会议纪要。\n国家: 美国\n人物: 美联储\n重要性: 4星
-DTSTART:20261231T000000Z
-SUMMARY:03:00 [大事] ★★★★ 美国 美联储公布货币政策会议纪要。
-UID:event-1148311@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国至12月26日当周初请失业金人数(万人)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 19\n前值: 18.1 万人
-DTSTART:20261231T001000Z
-SUMMARY:21:30 ★★★★ [黄金] 美国至12月26日当周初请失业金人数(万人)
-UID:data-1179876@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 23:00\n项目: 美国12月ISM制造业PMI\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 55.1\n前值: 55.4 --
 DTSTART:20270105T000000Z
 SUMMARY:23:00 ★★★★ [黄金] 美国12月ISM制造业PMI
@@ -32,7 +20,7 @@ SUMMARY:23:30 ★★★★ [原油] 美国至1月1日当周EIA原油库存(万�
 UID:data-1193506@econ-calendar
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国至1月2日当周初请失业金人数(万人)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: --\n前值: -- 万人
+DESCRIPTION:【经济数据】\n真实时间: 21:30\n项目: 美国至1月2日当周初请失业金人数(万人)\n国家: 美国\n重要性: 4星\n----------------\n今值: --\n预测: 19\n前值: 18.8 万人
 DTSTART:20270107T000000Z
 SUMMARY:21:30 ★★★★ [黄金] 美国至1月2日当周初请失业金人数(万人)
 UID:data-1193532@econ-calendar
