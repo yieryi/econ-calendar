@@ -2,48 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n真实时间: 00:00\n内容: 布宜诺斯艾利斯谷物交易所作物报告\n国家: 阿根廷\n人物: --\n重要性: 1星
-DTSTART:20270101T000000Z
-SUMMARY:00:00 [大事] ★ 阿根廷 布宜诺斯艾利斯谷物交易所作物报告
-UID:event-1199488@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n真实时间: 00:00\n内容: 美棉On-Call周报\n国家: 美国\n人物: --\n重要性: 1星
-DTSTART:20270101T001000Z
-SUMMARY:00:00 [大事] ★ 美国 美棉On-Call周报
-UID:event-1199498@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 08:00\n项目: 韩国12月出口年率\n国家: 韩国\n重要性: 1星\n----------------\n今值: 103.3\n预测: 87.9\n前值: 100.20 %
-DTSTART:20270101T002000Z
-SUMMARY:08:00 ★ [全球经济] 韩国12月出口年率
-UID:data-1193440@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 13:00\n项目: 中国至1月1日外购仔猪养殖利润(元/头)\n国家: 中国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -134.19 元/头
-DTSTART:20270101T003000Z
-SUMMARY:13:00 ★★★ [生猪] 中国至1月1日外购仔猪养殖利润(元/头)
-UID:data-1199295@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 13:00\n项目: 中国至1月1日自繁自养生猪养殖利润(元/头)\n国家: 中国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -297.23 元/头
-DTSTART:20270101T004000Z
-SUMMARY:13:00 ★★★ [生猪] 中国至1月1日自繁自养生猪养殖利润(元/头)
-UID:data-1199305@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 14:00\n项目: 马来西亚12月1-31日SPPOMA马棕油产量预估\n国家: 马来西亚\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -16.47 %
-DTSTART:20270101T005000Z
-SUMMARY:14:00 ★★★ [马棕油] 马来西亚12月1-31日SPPOMA马棕油产量预估
-UID:data-1198591@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n真实时间: 14:00\n项目: 马来西亚12月1-31日SGS马棕油出口量(吨)\n国家: 马来西亚\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: 956285 吨
-DTSTART:20270101T010000Z
-SUMMARY:14:00 ★★★ [马棕油] 马来西亚12月1-31日SGS马棕油出口量(吨)
-UID:data-1198592@econ-calendar
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n真实时间: 00:00\n项目: 马来西亚12月1-31日MPOA马棕油产量预估\n国家: 马来西亚\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: -10.53 %
 DTSTART:20270104T000000Z
 SUMMARY:00:00 ★★★ [马棕油] 马来西亚12月1-31日MPOA马棕油产量预估
@@ -2814,5 +2772,23 @@ DESCRIPTION:【财经大事】\n真实时间: 04:30\n内容: CFTC公布半周度
 DTSTART:20270130T003000Z
 SUMMARY:04:30 [大事] ★★ 美国 CFTC公布半周度持仓报告。
 UID:event-1197871@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 09:30\n项目: 中国1月官方制造业PMI\n国家: 中国\n重要性: 3星\n----------------\n今值: --\n预测: --\n前值: 49.5 
+DTSTART:20270131T000000Z
+SUMMARY:09:30 ★★★ [大宗商品] 中国1月官方制造业PMI
+UID:data-1193957@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 09:30\n项目: 中国1月非制造业PMI\n国家: 中国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: 50 
+DTSTART:20270131T001000Z
+SUMMARY:09:30 ★★ [大宗商品] 中国1月非制造业PMI
+UID:data-1193958@econ-calendar
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n真实时间: 09:30\n项目: 中国1月综合PMI\n国家: 中国\n重要性: 2星\n----------------\n今值: --\n预测: --\n前值: 50.4 --
+DTSTART:20270131T002000Z
+SUMMARY:09:30 ★★ [大宗商品] 中国1月综合PMI
+UID:data-1193959@econ-calendar
 END:VEVENT
 END:VCALENDAR
